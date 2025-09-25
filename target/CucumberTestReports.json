@@ -1,0 +1,117 @@
+[
+  {
+    "line": 1,
+    "elements": [
+      {
+        "start_timestamp": "2020-08-03T18:45:45.463Z",
+        "line": 8,
+        "name": "Login con teclado con posiciones",
+        "description": "",
+        "id": "caracteristica1;login-con-teclado-con-posiciones",
+        "type": "scenario",
+        "keyword": "Scenario",
+        "steps": [
+          {
+            "result": {
+              "duration": 339000000,
+              "status": "passed"
+            },
+            "line": 9,
+            "name": "dado que tengo mi credencial activa",
+            "match": {
+              "location": "com.mibanco.service.stepDefinitions.Session.dadoQueTengoMiCredencialActiva()"
+            },
+            "keyword": "Given "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 10,
+            "name": "se obtuvo las posiciones de teclado numerico",
+            "match": {
+              "location": "com.mibanco.service.stepDefinitions.Session.seObtuvoLasPosicionesDeTecladoNumerico()"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 4852000000,
+              "status": "passed"
+            },
+            "line": 11,
+            "name": "realizo el paso 1 del login",
+            "match": {
+              "arguments": [
+                {
+                  "val": "1",
+                  "offset": 16
+                }
+              ],
+              "location": "com.mibanco.service.stepDefinitions.Session.realizoElPasoDelLogin(int)"
+            },
+            "keyword": "When "
+          },
+          {
+            "result": {
+              "duration": 1862000000,
+              "status": "passed"
+            },
+            "line": 12,
+            "name": "realizo el paso 2 del login",
+            "match": {
+              "arguments": [
+                {
+                  "val": "2",
+                  "offset": 16
+                }
+              ],
+              "location": "com.mibanco.service.stepDefinitions.Session.realizoElPasoDelLogin(int)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "duration": 3596000000,
+              "status": "passed"
+            },
+            "line": 13,
+            "name": "realizo el paso 3 del login",
+            "match": {
+              "arguments": [
+                {
+                  "val": "3",
+                  "offset": 16
+                }
+              ],
+              "location": "com.mibanco.service.stepDefinitions.Session.realizoElPasoDelLogin(int)"
+            },
+            "keyword": "And "
+          },
+          {
+            "result": {
+              "status": "passed"
+            },
+            "line": 14,
+            "name": "obtengo el token de acceso a mi banco",
+            "match": {
+              "location": "com.mibanco.service.stepDefinitions.Session.obtengoElTokenDeAccesoAMiBanco()"
+            },
+            "keyword": "Then "
+          }
+        ],
+        "tags": [
+          {
+            "name": "@Prueba"
+          }
+        ]
+      }
+    ],
+    "name": "Caracteristica1",
+    "description": "",
+    "id": "caracteristica1",
+    "keyword": "Feature",
+    "uri": "file:src/test/java/com/mibanco/service/features/Prueba.feature",
+    "tags": []
+  }
+]
